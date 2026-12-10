@@ -225,16 +225,5 @@ RECONIX is intended strictly for authorized security testing, educational purpos
 
 The author is not responsible for misuse or damage caused by this tool.
 
-## Contributing
-
-Contributions, bug reports, and feature suggestions are welcome.
-
-Feel free to open an issue or submit a pull request.
-
-## License
-
-Choose and add an appropriate open-source license before distributing RECONIX.
-
----
 
 **RECONIX — Discover. Analyze. Understand.**
